@@ -1,0 +1,61 @@
+{
+  "info": {
+    "name": "School Locator API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Collection for addSchool and listSchools endpoints"
+  },
+  "item": [
+    {
+      "name": "Add School",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Oakwood High School\",\n  \"address\": \"123 Oak St, Springfield\",\n  \"latitude\": 37.1234,\n  \"longitude\": -121.5678\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/addSchool",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["addSchool"]
+        }
+      },
+      "response": [
+        {
+          "name": "Success",
+          "status": "Created",
+          "code": 201,
+          "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": 1,\n    \"name\": \"Oakwood High School\",\n    \"address\": \"123 Oak St, Springfield\",\n    \"latitude\": 37.1234,\n    \"longitude\": -121.5678\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "List Schools",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/listSchools?latitude=37.1234&longitude=-121.5678",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["listSchools"],
+          "query": [
+            { "key": "latitude", "value": "37.1234" },
+            { "key": "longitude", "value": "-121.5678" }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success",
+          "status": "OK",
+          "code": 200,
+          "body": "{\n  \"success\": true,\n  \"userLocation\": {\n    \"latitude\": 37.1234,\n    \"longitude\": -121.5678\n  },\n  \"data\": [\n    {\n      \"id\": 1,\n      \"name\": \"Oakwood High School\",\n      \"address\": \"123 Oak St, Springfield\",\n      \"latitude\": 37.1234,\n      \"longitude\": -121.5678,\n      \"distance_km\": 0\n    }\n  ]\n}"
+        }
+      ]
+    }
+  ]
+}
