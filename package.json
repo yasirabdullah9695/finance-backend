@@ -1,19 +1,19 @@
 {
-  "name": "school-locator-api",
+  "name": "finance-backend",
   "version": "1.0.0",
-  "description": "School management API with distance sorting",
+  "description": "Financial record management with RBAC",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js"
   },
-  "engines": {
-    "node": ">=16"
-  },
   "dependencies": {
-    "dotenv": "^16.1.4",
+    "bcrypt": "^5.1.0",
+    "lowdb": "^6.0.1",
     "express": "^4.18.2",
-    "mysql2": "^3.4.0"
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.0"
   },
   "devDependencies": {
     "nodemon": "^2.0.22"

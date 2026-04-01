@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2b$10$lyjPAs.SObDksaTfVFDDq.ERTXoM4qPluoqc9OxMie/9n8su14Sae",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-04-01T12:52:44.450Z",
+      "updatedAt": "2026-04-01T12:52:44.450Z"
+    }
+  ],
+  "records": []
+}
